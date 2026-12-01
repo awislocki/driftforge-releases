@@ -1,12 +1,25 @@
 {
-  "build": 152,
-  "version": "0.152",
+  "build": 159,
+  "version": "0.159",
   "date": "2026-12-01",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b152/Driftforge.exe",
-  "sha256": "dd476a4703929346ee87daf83a3f158a6770dfbc229c0f35c34f91ecc2e2e14f",
-  "size": 110463016,
-  "commit": "f0442c8828734f0b8606d220cfae494d81bbf6c4",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b159/Driftforge.exe",
+  "sha256": "84067d56f0a723dec24302a3515aff83679e01be66e5398a8bf12dfa8666daea",
+  "size": 110511144,
+  "commit": "a718c75ca1fb9fefa1e3fa9b6e7d7cda746041d9",
   "notes": [
+    {
+      "build": 159,
+      "version": "0.159",
+      "date": "2026-12-01",
+      "items": [
+        "Load overlay (O or the Load button): lanes and buildings tinted grey, green, yellow or red by how hard they work.",
+        "Over-fed machines now strain: they smoke as a warning and can break down to a trickle. A balanced line never strains.",
+        "Repair broken machines by hand, or research Repair Droids to fix them for you.",
+        "Soot Press: turns Scrubber Soot into Carbon - 4 Scrubbers feed 1 Press, which fuels 2 Burners.",
+        "Machines now run at exactly their recipe rate, so balanced lines are truly balanced.",
+        "Breakdowns can be switched off in Settings."
+      ]
+    },
     {
       "build": 152,
       "version": "0.152",

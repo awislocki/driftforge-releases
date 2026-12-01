@@ -2,6 +2,15 @@
 
 Newest build first.
 
+## Build 159 (0.159) - 2026-12-01
+
+- Load overlay (O or the Load button): lanes and buildings tinted grey, green, yellow or red by how hard they work.
+- Over-fed machines now strain: they smoke as a warning and can break down to a trickle. A balanced line never strains.
+- Repair broken machines by hand, or research Repair Droids to fix them for you.
+- Soot Press: turns Scrubber Soot into Carbon - 4 Scrubbers feed 1 Press, which fuels 2 Burners.
+- Machines now run at exactly their recipe rate, so balanced lines are truly balanced.
+- Breakdowns can be switched off in Settings.
+
 ## Build 152 (0.152) - 2026-12-01
 
 - New 3D launch: watch your rocket lift off from the hub in a cloud of pixel smoke, arc into space and land on the new world.
