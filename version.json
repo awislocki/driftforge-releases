@@ -1,12 +1,26 @@
 {
-  "build": 143,
-  "version": "0.143",
+  "build": 152,
+  "version": "0.152",
   "date": "2026-12-01",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b143/Driftforge.exe",
-  "sha256": "6bc553bbaa433444a4ceca1b0056fa5eb97b85a1990682bfe14f85d2298f57ea",
-  "size": 110165696,
-  "commit": "bb7d807c79f40ed4b8f1e8cb45cd5ea6093bb097",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b152/Driftforge.exe",
+  "sha256": "dd476a4703929346ee87daf83a3f158a6770dfbc229c0f35c34f91ecc2e2e14f",
+  "size": 110463016,
+  "commit": "f0442c8828734f0b8606d220cfae494d81bbf6c4",
   "notes": [
+    {
+      "build": 152,
+      "version": "0.152",
+      "date": "2026-12-01",
+      "items": [
+        "New 3D launch: watch your rocket lift off from the hub in a cloud of pixel smoke, arc into space and land on the new world.",
+        "New look for buildings: moving parts, chimney smoke, robot arms, and status lamps (green working, amber waiting, red blocked).",
+        "Ore now looks like part of the ground: stained soil, crystal outcrops and veins in rock, outlined when you place an extractor.",
+        "Belt tiers show on the belt sides; the homeworld is lit warm and asteroids cold.",
+        "New logo, game icon, and loading screen.",
+        "Two-finger twist turns the 3D view on touch screens.",
+        "Travel scenes can be set to Full, Short or Off in Settings; any key skips."
+      ]
+    },
     {
       "build": 143,
       "version": "0.143",

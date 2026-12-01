@@ -2,6 +2,16 @@
 
 Newest build first.
 
+## Build 152 (0.152) - 2026-12-01
+
+- New 3D launch: watch your rocket lift off from the hub in a cloud of pixel smoke, arc into space and land on the new world.
+- New look for buildings: moving parts, chimney smoke, robot arms, and status lamps (green working, amber waiting, red blocked).
+- Ore now looks like part of the ground: stained soil, crystal outcrops and veins in rock, outlined when you place an extractor.
+- Belt tiers show on the belt sides; the homeworld is lit warm and asteroids cold.
+- New logo, game icon, and loading screen.
+- Two-finger twist turns the 3D view on touch screens.
+- Travel scenes can be set to Full, Short or Off in Settings; any key skips.
+
 ## Build 143 (0.143) - 2026-12-01
 
 - Splitter family: Fork, Ratio Splitter (exact patterns like 1:2 or 1:1:2), Merger and Lane Balancer, all with Mk I to III.
