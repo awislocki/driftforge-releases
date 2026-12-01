@@ -1,12 +1,25 @@
 {
-  "build": 131,
-  "version": "0.131",
+  "build": 143,
+  "version": "0.143",
   "date": "2026-12-01",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b131/Driftforge.exe",
-  "sha256": "2162b702b429eb13e28426317f32d16d5bba6f6bec04a0ea737dc292e89e9998",
-  "size": 110065792,
-  "commit": "0f7701c8d43f46436e190051d209e0aff2b55db9",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b143/Driftforge.exe",
+  "sha256": "6bc553bbaa433444a4ceca1b0056fa5eb97b85a1990682bfe14f85d2298f57ea",
+  "size": 110165696,
+  "commit": "bb7d807c79f40ed4b8f1e8cb45cd5ea6093bb097",
   "notes": [
+    {
+      "build": 143,
+      "version": "0.143",
+      "date": "2026-12-01",
+      "items": [
+        "Splitter family: Fork, Ratio Splitter (exact patterns like 1:2 or 1:1:2), Merger and Lane Balancer, all with Mk I to III.",
+        "Smoke and clean air: smelters and burners pollute, solar dims and rich ore wears; Scrubbers and Carbon Capture towers fix it (hold E to see the smoke layer).",
+        "New games get scattered ore veins: every ore tile can be reached without paving over ore.",
+        "Hide the side panel with I or its button for a full-width view.",
+        "A top-bar button switches between the 3D and the classic 2D view.",
+        "Mk III belts now carry exactly 720 items a minute."
+      ]
+    },
     {
       "build": 131,
       "version": "0.131",

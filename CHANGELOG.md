@@ -2,6 +2,15 @@
 
 Newest build first.
 
+## Build 143 (0.143) - 2026-12-01
+
+- Splitter family: Fork, Ratio Splitter (exact patterns like 1:2 or 1:1:2), Merger and Lane Balancer, all with Mk I to III.
+- Smoke and clean air: smelters and burners pollute, solar dims and rich ore wears; Scrubbers and Carbon Capture towers fix it (hold E to see the smoke layer).
+- New games get scattered ore veins: every ore tile can be reached without paving over ore.
+- Hide the side panel with I or its button for a full-width view.
+- A top-bar button switches between the 3D and the classic 2D view.
+- Mk III belts now carry exactly 720 items a minute.
+
 ## Build 131 (0.131) - 2026-12-01
 
 - First public build of Driftforge.
