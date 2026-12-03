@@ -2,6 +2,20 @@
 
 Newest build first.
 
+## Build 198 (0.198) - 2026-12-03
+
+- The build menu is now a column on the left of the screen and only shows what you can build; research adds cards and tabs as it unlocks them.
+- Conveyors: click once to start a lane, move the mouse, click again to lay it (dragging still works). The placer is steadier: small mouse wobbles no longer bend the lane or flip the preview.
+- Build straight onto a lane: a building replaces the belts under it, a splitter dropped on a belt takes its direction, and a belt laid over an older belt upgrades it.
+- Splitters, Sorters and the rest of the family now feed a belt that turns right at the exit: no straight piece needed first.
+- New Fan Splitter (3 x 3, Lane Balancing): two lanes in, five out (three ahead, one out of each side), equal shares of every item.
+- Placement arrows are clearer: a proper arrow with a shaft, and yellow marks on every edge a piece hands items out of.
+- The world network: Route Pads, Landing Pads and Relay Beacons carry cargo between worlds on set routes, with a network screen (N) and a new world, the Pale Moon.
+- Era 3: the Orbital Yard, Truss Segments, the Catch Cradle, orbital mirrors and three launch doctrines to choose between.
+- Something out there has started to take an interest in what you build.
+- iPad and tablet layout: finger-sized buttons, a sliding side panel, Pencil hover and trackpad gestures.
+- Fixed: buildings going missing after switching from 3D to 2D and back.
+
 ## Build 159 (0.159) - 2026-12-01
 
 - Load overlay (O or the Load button): lanes and buildings tinted grey, green, yellow or red by how hard they work.
