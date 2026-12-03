@@ -1,12 +1,27 @@
 {
-  "build": 198,
-  "version": "0.198",
+  "build": 200,
+  "version": "0.200",
   "date": "2026-12-03",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b198/Driftforge.exe",
-  "sha256": "7a3398f829431d1d6713be4dcc3692d6b5e0266fc9a052e2f51c481af687447d",
-  "size": 110824800,
-  "commit": "76676cf60e8b33b8c84fa8c8180a4b5807c4ab02",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b200/Driftforge.exe",
+  "sha256": "3b42d7eda5afbbab22703f9ea3e80459465866e43c3fe416fc4cf4c562226230",
+  "size": 110849832,
+  "commit": "50265da9023a4b9c060482a2506f73ada2a3f990",
   "notes": [
+    {
+      "build": 200,
+      "version": "0.200",
+      "date": "2026-12-03",
+      "items": [
+        "A much slimmer interface: menus and text now take about a twelfth of the screen, where they took half.",
+        "The top bar is two small clusters. Stock shows up to 8 chips, what the goal needs first; +N lists the rest by name.",
+        "The goal is one line with a progress bar. Hover it for the full list, or click GOAL to keep it open.",
+        "The build menu is a narrow rail: click a tab and its cards fly out, take one and they fold away. A gold pill under the rail names what is in hand; number keys still pick from the lit tab.",
+        "The info panel (Guide, Research, Space, Stats, Selected) stays hidden until you press Info or I, or select a building.",
+        "The key list along the bottom is gone: a short hint shows when you take a tool, and ? or F1 opens every key.",
+        "The Guide writes out only your next step; the rest of its help is in topics that open one at a time.",
+        "Smaller minimap, and messages now appear at the bottom centre."
+      ]
+    },
     {
       "build": 198,
       "version": "0.198",

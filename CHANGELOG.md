@@ -2,6 +2,17 @@
 
 Newest build first.
 
+## Build 200 (0.200) - 2026-12-03
+
+- A much slimmer interface: menus and text now take about a twelfth of the screen, where they took half.
+- The top bar is two small clusters. Stock shows up to 8 chips, what the goal needs first; +N lists the rest by name.
+- The goal is one line with a progress bar. Hover it for the full list, or click GOAL to keep it open.
+- The build menu is a narrow rail: click a tab and its cards fly out, take one and they fold away. A gold pill under the rail names what is in hand; number keys still pick from the lit tab.
+- The info panel (Guide, Research, Space, Stats, Selected) stays hidden until you press Info or I, or select a building.
+- The key list along the bottom is gone: a short hint shows when you take a tool, and ? or F1 opens every key.
+- The Guide writes out only your next step; the rest of its help is in topics that open one at a time.
+- Smaller minimap, and messages now appear at the bottom centre.
+
 ## Build 198 (0.198) - 2026-12-03
 
 - The build menu is now a column on the left of the screen and only shows what you can build; research adds cards and tabs as it unlocks them.
