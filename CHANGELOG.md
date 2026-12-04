@@ -2,6 +2,21 @@
 
 Newest build first.
 
+## Build 236 (0.236) - 2026-12-04
+
+- The homeworld is round: zoom out in 3D and it curls into a globe with stars behind it. "Round worlds" in settings turns it off.
+- Unexplored land is a pale grey mist, so it no longer looks like space.
+- Hyper Rail (optional): Rail Track, Loading Docks and District Hubs that grow from Hamlet to City, with Burner, Electric, Maglev and Fusion engines.
+- Rockets stand on their pads in 3D and lift off from your own world; cargo and fuel go by weight, and rocket fuels can be researched.
+- Much more tech: endless research tracks, a fourth era (Fusion Plant, Prospector Rig, Nullstone), Prospector and Builder Droids, and Mk IV tiers.
+- Research costs far more, by era, so it can no longer be cleared in minutes at 4x.
+- A machine with no power goes dark, and its hover tip says why and what to do.
+- Drag with nothing in hand to move the view.
+- Pin recipes from any recipe row: they sit beside the build rail and open as cards with live needs.
+- The study strip says why a study is stuck.
+- Future unlocks are hidden in the tech tree and codex until you reach them.
+- Fixed: shapes in the 2D view that vanished, with errors, far from the map's centre.
+
 ## Build 200 (0.200) - 2026-12-03
 
 - A much slimmer interface: menus and text now take about a twelfth of the screen, where they took half.
