@@ -1,12 +1,28 @@
 {
-  "build": 236,
-  "version": "0.236",
+  "build": 257,
+  "version": "0.257",
   "date": "2026-12-04",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b236/Driftforge.exe",
-  "sha256": "dbb475608904ed1a948f4080bb3a3f43bee60e3ce83e8e634790252299f6602b",
-  "size": 111126464,
-  "commit": "6883b4995c9993de01bb095f6d6f1067596510ca",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b257/Driftforge.exe",
+  "sha256": "1f97870ac588a23a26fc41b43ae1ad4a6a234179f363a5f426ae7f7f1d4702b5",
+  "size": 111255520,
+  "commit": "d45710eabc1edca6fc64a5770e3243a7434db048",
   "notes": [
+    {
+      "build": 257,
+      "version": "0.257",
+      "date": "2026-12-04",
+      "items": [
+        "- The homeworld wraps around: pan far enough in any direction and you come back to your base. Existing saves keep everything where it was.",
+        "- New sounds for building, upgrading, research, launches, trains and power, with a quiet background ambience for each kind of base.",
+        "- Background music, different every session and for each kind of base. A new Music slider in Settings sets its volume.",
+        "- Flow settings on splitters: set the whole piece to Low (30 a minute), Medium (60), High (120) or Full to stop machines being over-fed.",
+        "- New Limiter conveyor piece (Logistics): a single lane piece with the same Flow settings.",
+        "- Belt arrows slow down and stop where a line is backed up.",
+        "- Click a belt to light up the path its items take from there to the Hub.",
+        "- Mk II conveyors are steel blue instead of green, and tier marks on belts and buildings are much quieter.",
+        "- A marker at the edge of the screen points to the Hub when it is out of view; click it or press H to jump back."
+      ]
+    },
     {
       "build": 236,
       "version": "0.236",

@@ -2,6 +2,18 @@
 
 Newest build first.
 
+## Build 257 (0.257) - 2026-12-04
+
+- - The homeworld wraps around: pan far enough in any direction and you come back to your base. Existing saves keep everything where it was.
+- - New sounds for building, upgrading, research, launches, trains and power, with a quiet background ambience for each kind of base.
+- - Background music, different every session and for each kind of base. A new Music slider in Settings sets its volume.
+- - Flow settings on splitters: set the whole piece to Low (30 a minute), Medium (60), High (120) or Full to stop machines being over-fed.
+- - New Limiter conveyor piece (Logistics): a single lane piece with the same Flow settings.
+- - Belt arrows slow down and stop where a line is backed up.
+- - Click a belt to light up the path its items take from there to the Hub.
+- - Mk II conveyors are steel blue instead of green, and tier marks on belts and buildings are much quieter.
+- - A marker at the edge of the screen points to the Hub when it is out of view; click it or press H to jump back.
+
 ## Build 236 (0.236) - 2026-12-04
 
 - The homeworld is round: zoom out in 3D and it curls into a globe with stars behind it. "Round worlds" in settings turns it off.
