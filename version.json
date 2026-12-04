@@ -1,12 +1,28 @@
 {
-  "build": 268,
-  "version": "0.268",
+  "build": 298,
+  "version": "0.298",
   "date": "2026-12-04",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b268/Driftforge.exe",
-  "sha256": "0eae6b277749589ea14b1d484c87c2ac157ada5d58b287d3cd45faab849f8833",
-  "size": 111292288,
-  "commit": "4fbd404263e63c68331297380c514e2237e87b23",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b298/Driftforge.exe",
+  "sha256": "fe6b2fd70424805460625d2f12961897de714bd5b7ca5ea21f55eb8986d93b19",
+  "size": 111476440,
+  "commit": "a01f647ae716710ec1a78c6babc8683762bf0b9f",
   "notes": [
+    {
+      "build": 298,
+      "version": "0.298",
+      "date": "2026-12-04",
+      "items": [
+        "- New landmark, the Institute (one per Homeworld, unlocked by Methodical Study): Study Benches and Research Labs within 16 tiles of it are its intake docks. Existing saves keep studying as before until you build one.",
+        "- Standing projects at the Institute: pick one and feed it a small stream of items for a bonus (for example Deep Survey: +10% extraction of one ore). Running dry only removes the bonus.",
+        "- The Command Hub and the Institute grow by era, from a landing site to a township, a city and a capital. A second standing project opens in the Orbital era and a third in the Asteroid Industry era.",
+        "- Flow on Limiters and splitters can be set to any ten items a minute, not just Low, Medium and High.",
+        "- Fixed: a machine fed through a Limiter at or below what it takes no longer strains or breaks down.",
+        "- Conveyors draw a quarter of the power they did (four tiles to the kW).",
+        "- Combustion research costs about half what it did.",
+        "- Play log: the game keeps notes on how you play (research unlocked, panels opened, time played) in a file on this computer to help balance it. Nothing is ever sent anywhere; switch it off in Settings.",
+        "- The Settings list scrolls, so Done is always reachable on small screens."
+      ]
+    },
     {
       "build": 268,
       "version": "0.268",

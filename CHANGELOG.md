@@ -2,6 +2,18 @@
 
 Newest build first.
 
+## Build 298 (0.298) - 2026-12-04
+
+- - New landmark, the Institute (one per Homeworld, unlocked by Methodical Study): Study Benches and Research Labs within 16 tiles of it are its intake docks. Existing saves keep studying as before until you build one.
+- - Standing projects at the Institute: pick one and feed it a small stream of items for a bonus (for example Deep Survey: +10% extraction of one ore). Running dry only removes the bonus.
+- - The Command Hub and the Institute grow by era, from a landing site to a township, a city and a capital. A second standing project opens in the Orbital era and a third in the Asteroid Industry era.
+- - Flow on Limiters and splitters can be set to any ten items a minute, not just Low, Medium and High.
+- - Fixed: a machine fed through a Limiter at or below what it takes no longer strains or breaks down.
+- - Conveyors draw a quarter of the power they did (four tiles to the kW).
+- - Combustion research costs about half what it did.
+- - Play log: the game keeps notes on how you play (research unlocked, panels opened, time played) in a file on this computer to help balance it. Nothing is ever sent anywhere; switch it off in Settings.
+- - The Settings list scrolls, so Done is always reachable on small screens.
+
 ## Build 268 (0.268) - 2026-12-04
 
 - - The homeworld globe is now drawn at the map's true size: one full spin brings you back to the Hub. You can zoom out further to see the whole globe.
