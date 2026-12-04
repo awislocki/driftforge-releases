@@ -2,6 +2,13 @@
 
 Newest build first.
 
+## Build 268 (0.268) - 2026-12-04
+
+- - The homeworld globe is now drawn at the map's true size: one full spin brings you back to the Hub. You can zoom out further to see the whole globe.
+- - By-product side port: Mk III and Mk IV Smelters, Assemblers and Fabricators give Slag or Offcuts from a small port on their right side. It is optional and never slows the machine; belt it into a Smelter to re-melt Slag into Glass or Offcuts into Iron Plate.
+- - Analyst Droids now advise Flow settings: findings name the Splitter or Limiter and the step to set, with a one-click Fix, and warn about machines that are about to overheat or run short.
+- - New research, Machine Learning: Analysts can set Flow themselves for the kinds you allow. They make fewer mistakes with practice and with the new endless research Training Sets, and correct any mistake themselves.
+
 ## Build 257 (0.257) - 2026-12-04
 
 - - The homeworld wraps around: pan far enough in any direction and you come back to your base. Existing saves keep everything where it was.
