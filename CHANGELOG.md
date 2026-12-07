@@ -2,6 +2,12 @@
 
 Newest build first.
 
+## Build 319 (0.319) - 2026-12-07
+
+- - New: after you place a tunnel, bridge or bore entry, the game offers the finished pair. A ghost exit shows at the farthest legal tile straight ahead; press T or tap the chip beside it to build it. Placing the exit by hand still works as before.
+- - Biome borders are softer: the ground blends from one biome to the next in an uneven band instead of a staircase of tiles, and the dark line along those borders is much quieter. Cliffs and shorelines keep their edge.
+- - Cinematic view now visits other bases with four or more buildings (it was eight), so small outposts get filmed.
+
 ## Build 308 (0.308) - 2026-12-07
 
 - - Cinematic view: belt shots now follow the busiest stretch of a line and keep the machines it feeds in the middle of the picture, instead of drifting over open ground.

@@ -1,12 +1,22 @@
 {
-  "build": 308,
-  "version": "0.308",
+  "build": 319,
+  "version": "0.319",
   "date": "2026-12-07",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b308/Driftforge.exe",
-  "sha256": "4cbfa3389e55ac3e4a5e6efa5f903e14f14d33192f2ea8aa655405db69cc433d",
-  "size": 111535776,
-  "commit": "9ce6585219d965c1bd05584653834579f5bae1e3",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b319/Driftforge.exe",
+  "sha256": "8d92896f9f6cd7e6faebefe5868ffb3de7e11e0b6da348e868d1038785a880bb",
+  "size": 111570808,
+  "commit": "8636a1216edce7a66b3afd999ac061df7e7ecc81",
   "notes": [
+    {
+      "build": 319,
+      "version": "0.319",
+      "date": "2026-12-07",
+      "items": [
+        "- New: after you place a tunnel, bridge or bore entry, the game offers the finished pair. A ghost exit shows at the farthest legal tile straight ahead; press T or tap the chip beside it to build it. Placing the exit by hand still works as before.",
+        "- Biome borders are softer: the ground blends from one biome to the next in an uneven band instead of a staircase of tiles, and the dark line along those borders is much quieter. Cliffs and shorelines keep their edge.",
+        "- Cinematic view now visits other bases with four or more buildings (it was eight), so small outposts get filmed."
+      ]
+    },
     {
       "build": 308,
       "version": "0.308",
