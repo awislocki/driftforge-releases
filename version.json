@@ -1,12 +1,21 @@
 {
-  "build": 306,
-  "version": "0.306",
+  "build": 308,
+  "version": "0.308",
   "date": "2026-12-07",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b306/Driftforge.exe",
-  "sha256": "4a1199e9dd546c165b6c104de633998afb1cb4c055eeb1229e584e3bedbe7f03",
-  "size": 111534832,
-  "commit": "12a31909c2f44a3924f7575932b7cfe6bba88f9b",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b308/Driftforge.exe",
+  "sha256": "4cbfa3389e55ac3e4a5e6efa5f903e14f14d33192f2ea8aa655405db69cc433d",
+  "size": 111535776,
+  "commit": "9ce6585219d965c1bd05584653834579f5bae1e3",
   "notes": [
+    {
+      "build": 308,
+      "version": "0.308",
+      "date": "2026-12-07",
+      "items": [
+        "- Cinematic view: belt shots now follow the busiest stretch of a line and keep the machines it feeds in the middle of the picture, instead of drifting over open ground.",
+        "- Cinematic view: a lost flight no longer shows a line during the film. Breakdowns and other warnings still do."
+      ]
+    },
     {
       "build": 306,
       "version": "0.306",

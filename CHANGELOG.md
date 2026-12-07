@@ -2,6 +2,11 @@
 
 Newest build first.
 
+## Build 308 (0.308) - 2026-12-07
+
+- - Cinematic view: belt shots now follow the busiest stretch of a line and keep the machines it feeds in the middle of the picture, instead of drifting over open ground.
+- - Cinematic view: a lost flight no longer shows a line during the film. Breakdowns and other warnings still do.
+
 ## Build 306 (0.306) - 2026-12-07
 
 - - New: Cinematic view. Leave the game alone for 3 minutes and the camera takes over, with slow push-ins, orbits, belt and rail glides and a pull-back to the globe, showing off your factory with the interface hidden. Start it at once with K or from the pause menu.
