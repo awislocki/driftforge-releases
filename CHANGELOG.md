@@ -2,6 +2,13 @@
 
 Newest build first.
 
+## Build 306 (0.306) - 2026-12-07
+
+- - New: Cinematic view. Leave the game alone for 3 minutes and the camera takes over, with slow push-ins, orbits, belt and rail glides and a pull-back to the globe, showing off your factory with the interface hidden. Start it at once with K or from the pause menu.
+- - Any key, click, scroll or mouse movement ends it and puts the view back exactly where you had it. That first input does nothing else.
+- - The factory keeps working while it plays, and a paused game stays paused.
+- - Settings has a new row, "Cinematic view after": Off, 1, 3, 5 or 10 minutes.
+
 ## Build 298 (0.298) - 2026-12-04
 
 - - New landmark, the Institute (one per Homeworld, unlocked by Methodical Study): Study Benches and Research Labs within 16 tiles of it are its intake docks. Existing saves keep studying as before until you build one.

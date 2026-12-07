@@ -1,12 +1,23 @@
 {
-  "build": 298,
-  "version": "0.298",
-  "date": "2026-12-04",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b298/Driftforge.exe",
-  "sha256": "fe6b2fd70424805460625d2f12961897de714bd5b7ca5ea21f55eb8986d93b19",
-  "size": 111476440,
-  "commit": "a01f647ae716710ec1a78c6babc8683762bf0b9f",
+  "build": 306,
+  "version": "0.306",
+  "date": "2026-12-07",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b306/Driftforge.exe",
+  "sha256": "4a1199e9dd546c165b6c104de633998afb1cb4c055eeb1229e584e3bedbe7f03",
+  "size": 111534832,
+  "commit": "12a31909c2f44a3924f7575932b7cfe6bba88f9b",
   "notes": [
+    {
+      "build": 306,
+      "version": "0.306",
+      "date": "2026-12-07",
+      "items": [
+        "- New: Cinematic view. Leave the game alone for 3 minutes and the camera takes over, with slow push-ins, orbits, belt and rail glides and a pull-back to the globe, showing off your factory with the interface hidden. Start it at once with K or from the pause menu.",
+        "- Any key, click, scroll or mouse movement ends it and puts the view back exactly where you had it. That first input does nothing else.",
+        "- The factory keeps working while it plays, and a paused game stays paused.",
+        "- Settings has a new row, \"Cinematic view after\": Off, 1, 3, 5 or 10 minutes."
+      ]
+    },
     {
       "build": 298,
       "version": "0.298",
