@@ -2,6 +2,14 @@
 
 Newest build first.
 
+## Build 351 (0.351) - 2026-12-08
+
+- The game starts in about half the time. On the test machine Pixel art is up in about 5 seconds (was 9) and Diorama in about 8 (was 18)
+- Large bases run smoother: the 3D view does about a quarter less work each frame, with the same picture
+- Diorama: grass, rock, sand and worn metal now come from photographs, under a photographed sky
+- New setting, Diorama detail: Full, or Light, which turns off reflections, glow and lens blur for weaker graphics cards
+- On Windows the game keeps a checked copy of its own files in its user folder; most of the faster start comes from that
+
 ## Build 333 (0.333) - 2026-12-08
 
 - New look for the 3D view on a desktop: Diorama. The world drawn as a small model under daylight, with worn metal and paint, soft shadows, reflecting water and a slight lens blur

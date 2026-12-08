@@ -1,12 +1,24 @@
 {
-  "build": 333,
-  "version": "0.333",
+  "build": 351,
+  "version": "0.351",
   "date": "2026-12-08",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b333/Driftforge.exe",
-  "sha256": "0b529769ed9ca4abd307c4efed4637ef896d2f2a3becdda218d476bf429e2d2d",
-  "size": 111601480,
-  "commit": "3b3acb3536b8a4a6042a3670c23c34ea4a34c11c",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b351/Driftforge.exe",
+  "sha256": "8be360c1815a2fd3ae9d0228e8cd649d05d782c49a3462eddb99ba564cb8c766",
+  "size": 120217224,
+  "commit": "c69c096f1ee148d95879d53e5eb429efaf4f8b6a",
   "notes": [
+    {
+      "build": 351,
+      "version": "0.351",
+      "date": "2026-12-08",
+      "items": [
+        "The game starts in about half the time. On the test machine Pixel art is up in about 5 seconds (was 9) and Diorama in about 8 (was 18)",
+        "Large bases run smoother: the 3D view does about a quarter less work each frame, with the same picture",
+        "Diorama: grass, rock, sand and worn metal now come from photographs, under a photographed sky",
+        "New setting, Diorama detail: Full, or Light, which turns off reflections, glow and lens blur for weaker graphics cards",
+        "On Windows the game keeps a checked copy of its own files in its user folder; most of the faster start comes from that"
+      ]
+    },
     {
       "build": 333,
       "version": "0.333",
