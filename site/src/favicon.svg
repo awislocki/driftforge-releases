@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe29a"/>
+      <stop offset="1" stop-color="#e0a83a"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#7fe0b0"/>
+      <stop offset="0.6" stop-color="#2f8f6e"/>
+      <stop offset="1" stop-color="#173d3a"/>
+    </radialGradient>
+    <linearGradient id="swing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd166" stop-opacity="0.05"/>
+      <stop offset="0.7" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#fff1b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#10131c"/>
+  <g transform="translate(250 262) scale(2.75)">
+    <circle r="72" fill="none" stroke="#5ec8ff" stroke-width="3" stroke-dasharray="5 8" opacity="0.75"/>
+    <circle r="50" fill="none" stroke="url(#gold)" stroke-width="13" stroke-dasharray="13.1 8"/>
+    <circle r="41" fill="none" stroke="url(#gold)" stroke-width="8"/>
+    <circle r="33" fill="#26324a"/>
+    <circle r="33" fill="none" stroke="#5ec8ff" stroke-width="2.5" stroke-dasharray="5 6"/>
+    <circle r="25" fill="url(#planet)"/>
+    <path d="M-16 6 q10 -8 20 -2 t16 -3" fill="none" stroke="#1b5c4b" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M-54 -48 A 72 72 0 0 1 43 -58" fill="none" stroke="url(#swing)" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(55 -46) rotate(50)">
+      <path d="M0 -26 C 10 -14, 10 10, 7 18 L -7 18 C -10 10, -10 -14, 0 -26 z" fill="#eef2f8" stroke="#10131c" stroke-width="3"/>
+      <circle cx="0" cy="-6" r="4.5" fill="#5ec8ff" stroke="#10131c" stroke-width="2"/>
+      <path d="M-7 8 L -15 22 L -6 18 z M7 8 L 15 22 L 6 18 z" fill="#c4452f" stroke="#10131c" stroke-width="2"/>
+      <path d="M-4 19 L 0 31 L 4 19 z" fill="#ffd166"/>
+    </g>
+  </g>
+</svg>

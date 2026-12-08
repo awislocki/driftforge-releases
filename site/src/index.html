@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driftforge: a factory game about lanes, from one world to many</title>
+<meta name="description" content="Driftforge is a factory game for Windows. Mine ore, lay lanes of belts tuned to exact ratios, power the line, then launch rockets and build again on asteroids.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#10131c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Driftforge">
+<meta property="og:description" content="A factory game about lanes. Forged on one world, bound for many.">
+<meta property="og:image" content="/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script src="/theme.js"></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the game</a>
+
+<header class="top">
+  <a class="brand" href="/" aria-label="Driftforge, top of the page">
+    <img src="/favicon.svg" alt="" width="40" height="40">
+    <span>Driftforge</span>
+  </a>
+  <nav class="top-nav" aria-label="On this page">
+    <a href="#line">The game</a>
+    <a href="#looks">Two looks</a>
+    <a href="#new">What's new</a>
+  </nav>
+  <button class="theme" type="button">Light</button>
+  <a class="btn btn-small" href="https://github.com/awislocki/driftforge-releases/releases/latest/download/Driftforge.exe">Download</a>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <h1><span>Forged on one world,</span> <span>bound for many.</span></h1>
+    <div class="hero-text">
+      <p class="lead">Driftforge is a factory game about lanes. Mine ore, belt it through machines tuned to exact ratios, keep the line powered, then launch rockets and build again on asteroids.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/awislocki/driftforge-releases/releases/latest/download/Driftforge.exe">Download for Windows</a>
+        <p class="note" id="build-note">Build 333, 106 MB. Windows 10 or later.</p>
+      </div>
+    </div>
+    <figure class="screen hero-screen">
+      <img id="hero-img" src="/media/hero-still.webp" data-loop="/media/hero-loop.webp" width="1280" height="720" fetchpriority="high"
+        alt="A small factory seen from above at an angle: belts carry copper ore from extractors through smelters to the Hub, with assemblers and storage beside it.">
+      <figcaption><span>The sample factory. Every picture on this page comes from the game.</span> <button class="loop-toggle" type="button" hidden>Pause</button></figcaption>
+    </figure>
+  </section>
+
+  <div class="line" id="line">
+    <div class="belt" aria-hidden="true"><div class="belt-run"></div></div>
+
+    <section class="station">
+      <div class="machine" aria-hidden="true">1</div>
+      <div class="station-text">
+        <h2>Mine</h2>
+        <p>Your homeworld is a whole planet, with mountains, rivers and lakes. Ore lies in scattered veins: set extractors on one and the first lane begins.</p>
+        <p>Most of the map starts dark. Survey Droids map it and find rich veins, wrecks and data caches.</p>
+      </div>
+      <figure class="screen">
+        <img src="/media/terrain-1600.webp" srcset="/media/terrain-800.webp 800w, /media/terrain-1600.webp 1600w" sizes="(min-width: 960px) 52vw, 86vw" width="1600" height="900" loading="lazy"
+          alt="A lake, grassland and a stepped rock ridge with snow along its top. A patch of ore sits by the shore and unexplored land is grey mist at the edge.">
+        <figcaption>A lake and a ridge on the homeworld. The grey at the top is land no droid has mapped yet.</figcaption>
+      </figure>
+    </section>
+
+    <section class="station">
+      <div class="machine" aria-hidden="true">2</div>
+      <div class="station-text">
+        <h2>Lay lanes</h2>
+        <p>Every recipe balances in small whole numbers, such as one smelter to two assemblers. A Mk I lane carries 360 items a minute, Mk II 540 and Mk III 720, so a line you balance on paper stays balanced when it runs.</p>
+        <p>Fork, split by ratio, merge and balance. Bridge rivers, bore through rock, or stack a second storey of belts over the first.</p>
+      </div>
+      <figure class="screen">
+        <img src="/media/path-1600.webp" srcset="/media/path-800.webp 800w, /media/path-1600.webp 1600w" sizes="(min-width: 960px) 52vw, 86vw" width="1600" height="900" loading="lazy"
+          alt="The sample factory with one run of belts lit pale from an extractor to the Hub, which is outlined.">
+        <figcaption>Click a belt and the path its items take to the Hub lights up.</figcaption>
+      </figure>
+    </section>
+
+    <section class="station">
+      <div class="machine" aria-hidden="true">3</div>
+      <div class="station-text">
+        <h2>Power and research</h2>
+        <p>Long lanes need power. Pylons and grid masts decide how far a lane can reach, and smoke from burners dims your solar until you scrub it.</p>
+        <p>Research labs are fed by belt like any other machine. The tech tree runs four eras, from the first smelter to fusion.</p>
+      </div>
+      <figure class="screen">
+        <img src="/media/tech-1600.webp" srcset="/media/tech-800.webp 800w, /media/tech-1600.webp 1600w" sizes="(min-width: 960px) 52vw, 86vw" width="1600" height="900" loading="lazy"
+          alt="The tech tree screen: research cards joined by lines, grouped under Homeworld Industry, Power and Logistics, and Orbital.">
+        <figcaption>The tech tree. What you have not reached yet stays hidden.</figcaption>
+      </figure>
+    </section>
+
+    <section class="station">
+      <div class="machine" aria-hidden="true">4</div>
+      <div class="station-text">
+        <h2>Launch</h2>
+        <p>Rockets lift off from pads on the homeworld. Cargo and fuel go by weight, better fuels can be researched, and not every flight comes back.</p>
+      </div>
+      <figure class="screen">
+        <img src="/media/launch-1600.webp" srcset="/media/launch-800.webp 800w, /media/launch-1600.webp 1600w" sizes="(min-width: 960px) 52vw, 86vw" width="1600" height="900" loading="lazy"
+          alt="A rocket climbing on a trail of smoke into an orange sky, the curve of the homeworld below it.">
+        <figcaption>Leaving the homeworld. Travel scenes keep the Pixel art look.</figcaption>
+      </figure>
+    </section>
+
+    <section class="station">
+      <div class="machine" aria-hidden="true">5</div>
+      <div class="station-text">
+        <h2>Settle and connect</h2>
+        <p>An asteroid has ores the homeworld lacks. Land, build an outpost and send the cargo back.</p>
+        <p>Route Pads, Landing Pads and Relay Beacons carry it between worlds on set routes, so the line you started on the homeworld ends up crossing several worlds.</p>
+      </div>
+      <figure class="screen">
+        <img src="/media/rock-1600.webp" srcset="/media/rock-800.webp 800w, /media/rock-1600.webp 1600w" sizes="(min-width: 960px) 52vw, 86vw" width="1600" height="900" loading="lazy"
+          alt="A grey asteroid surface with a lander, a rocket on its pad and patches of red, pink, blue and yellow ore.">
+        <figcaption>An outpost on an asteroid: a lander, a rocket on its pad and ores the homeworld does not have.</figcaption>
+      </figure>
+    </section>
+
+    <section class="junction" id="looks">
+      <div class="node" aria-hidden="true"></div>
+      <h2>Two looks</h2>
+      <p class="wide-text">Pixel art is the default look. Diorama draws the same world as a small model under daylight. Switch between them in Settings &gt; Look.</p>
+      <figure class="compare">
+        <div class="compare-frame screen">
+          <img class="compare-b" src="/media/factory-1600.webp" srcset="/media/factory-800.webp 800w, /media/factory-1600.webp 1600w" sizes="(min-width: 960px) 80vw, 86vw" width="1600" height="900" loading="lazy"
+            alt="The sample factory in the Diorama look: smooth surfaces, soft shadows and photographed ground.">
+          <img class="compare-a" src="/media/factory_pixel-1600.webp" srcset="/media/factory_pixel-800.webp 800w, /media/factory_pixel-1600.webp 1600w" sizes="(min-width: 960px) 80vw, 86vw" width="1600" height="900" loading="lazy"
+            alt="The same factory in the Pixel art look: chunky pixels, flat colours and dark outlines.">
+          <span class="tag tag-a">Pixel art</span>
+          <span class="tag tag-b">Diorama</span>
+          <span class="compare-bar" aria-hidden="true"></span>
+          <input class="compare-range" type="range" min="0" max="100" value="50" step="1" aria-label="How much of the picture shows Pixel art; the rest shows Diorama">
+        </div>
+        <figcaption>The same factory from the same camera. Drag across the picture, or use the arrow keys.</figcaption>
+      </figure>
+    </section>
+
+    <section class="junction" id="reading">
+      <div class="node" aria-hidden="true"></div>
+      <h2>Reading the line</h2>
+      <p class="wide-text">Your factory will almost work. The game shows you where it fails.</p>
+      <dl class="keys">
+        <div>
+          <dt><kbd>F</kbd> Flow trace</dt>
+          <dd>Where every lane goes, its rate, its splits and the place it chokes.</dd>
+        </div>
+        <div>
+          <dt><kbd>O</kbd> Load</dt>
+          <dd>Lanes and buildings tinted grey, green, yellow or red by how hard they work.</dd>
+        </div>
+        <div>
+          <dt>Analyst Droids</dt>
+          <dd>They patrol the factory and list what holds your lanes up. Each entry has Show and Fix.</dd>
+        </div>
+        <div>
+          <dt><kbd>K</kbd> Cinematic view</dt>
+          <dd>The camera takes over and films the factory while it keeps working.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="junction" id="new">
+      <div class="node" aria-hidden="true"></div>
+      <h2>What's new</h2>
+      <ol class="builds" id="builds">
+        <li>
+          <h3>Build 333 <time datetime="2026-12-08">8 December 2026</time></h3>
+          <ul>
+            <li>New look for the 3D view on a desktop: Diorama. The world drawn as a small model under daylight, with worn metal and paint, soft shadows, reflecting water and a slight lens blur</li>
+            <li>Turn it on in Settings &gt; Look. The game saves and starts again to switch, and a start in the Diorama look takes about twice as long</li>
+            <li>Pixel art stays the default</li>
+          </ul>
+        </li>
+      </ol>
+      <p><a class="link" href="https://github.com/awislocki/driftforge-releases/blob/main/CHANGELOG.md">Every build's changes, on GitHub</a></p>
+    </section>
+
+    <section class="junction pad" id="download">
+      <div class="machine machine-pad" aria-hidden="true">
+        <svg viewBox="-16 -32 32 64" width="22" height="44"><path d="M0 -26 C 10 -14, 10 10, 7 18 L -7 18 C -10 10, -10 -14, 0 -26 z" fill="#eef2f8" stroke="#10131c" stroke-width="3"/><circle cx="0" cy="-6" r="4.5" fill="#5ec8ff" stroke="#10131c" stroke-width="2"/><path d="M-7 8 L -15 22 L -6 18 z M7 8 L 15 22 L 6 18 z" fill="#ff4d2e" stroke="#10131c" stroke-width="2"/><path d="M-4 19 L 0 31 L 4 19 z" fill="#ffd166"/></svg>
+      </div>
+      <div class="pad-main">
+        <h2>Start your own line</h2>
+        <div class="cta">
+          <a class="btn" href="https://github.com/awislocki/driftforge-releases/releases/latest/download/Driftforge.exe">Download for Windows</a>
+          <p class="note" id="build-note-2">Build 333, 106 MB. One file, nothing to install.</p>
+        </div>
+      </div>
+      <ul class="facts">
+        <li>Windows 10 or later, 64-bit. Pixel art runs on almost any graphics card; Diorama needs a newer one, and the game says so if yours cannot run it.</li>
+        <li>The game is not signed yet, so Windows warns about an unknown publisher the first time. Choose More info, then Run anyway.</li>
+        <li>It checks GitHub for new builds and offers each one with its list of changes. Nothing about you or how you play is sent anywhere.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <p>Driftforge is made with the Godot engine.</p>
+  <p><a class="link" href="https://github.com/awislocki/driftforge-releases/releases">All builds on GitHub</a></p>
+</footer>
+</body>
+</html>
