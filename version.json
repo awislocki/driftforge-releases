@@ -1,12 +1,21 @@
 {
-  "build": 319,
-  "version": "0.319",
-  "date": "2026-12-07",
-  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b319/Driftforge.exe",
-  "sha256": "8d92896f9f6cd7e6faebefe5868ffb3de7e11e0b6da348e868d1038785a880bb",
-  "size": 111570808,
-  "commit": "8636a1216edce7a66b3afd999ac061df7e7ecc81",
+  "build": 321,
+  "version": "0.321",
+  "date": "2026-12-08",
+  "url": "https://github.com/awislocki/driftforge-releases/releases/download/b321/Driftforge.exe",
+  "sha256": "0ad9ed0965c2babc794d40dcb72d973652cb9cb382c29000a7413381f09d5537",
+  "size": 111578256,
+  "commit": "a80a1dba403b95c2f745db8e2c17bb41caaf5768",
   "notes": [
+    {
+      "build": 321,
+      "version": "0.321",
+      "date": "2026-12-08",
+      "items": [
+        "- Biome borders blend over a wider band: two to three tiles each side instead of about one, with larger, looser lobes.",
+        "- Steps between ground levels no longer run as a staircase: corners that stick out are cut and corners tucked in are filled, so a diagonal step runs straight (3D view). Tiles with a building or ore on them stay square, and the ground squares up under anything you build on a step."
+      ]
+    },
     {
       "build": 319,
       "version": "0.319",

@@ -2,6 +2,11 @@
 
 Newest build first.
 
+## Build 321 (0.321) - 2026-12-08
+
+- - Biome borders blend over a wider band: two to three tiles each side instead of about one, with larger, looser lobes.
+- - Steps between ground levels no longer run as a staircase: corners that stick out are cut and corners tucked in are filled, so a diagonal step runs straight (3D view). Tiles with a building or ore on them stay square, and the ground squares up under anything you build on a step.
+
 ## Build 319 (0.319) - 2026-12-07
 
 - - New: after you place a tunnel, bridge or bore entry, the game offers the finished pair. A ghost exit shows at the farthest legal tile straight ahead; press T or tap the chip beside it to build it. Placing the exit by hand still works as before.
