@@ -2,6 +2,14 @@
 
 Newest build first.
 
+## Build 333 (0.333) - 2026-12-08
+
+- New look for the 3D view on a desktop: Diorama. The world drawn as a small model under daylight, with worn metal and paint, soft shadows, reflecting water and a slight lens blur
+- Turn it on in Settings > Look. The game saves and starts again to switch, and a start in the Diorama look takes about twice as long
+- Pixel art stays the default, and it is the only look on iPad
+- Diorama needs a newer graphics card. Where it cannot run, the game says so and stays in Pixel art
+- Build-menu pictures and travel scenes keep the Pixel art look in both
+
 ## Build 321 (0.321) - 2026-12-08
 
 - - Biome borders blend over a wider band: two to three tiles each side instead of about one, with larger, looser lobes.
